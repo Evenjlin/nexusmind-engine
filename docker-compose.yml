@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  nexusmind-engine:
+    build: .
+    container_name: nexusmind_core_container
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./workspace_history:/app/workspace_history
+    restart: unless-stopped

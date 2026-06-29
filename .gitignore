@@ -1,0 +1,11 @@
+# Local API Secrets
+.env
+
+# Python Environment & Bloat
+.venv/
+__pycache__/
+*.pyc
+
+# Docker state (optional, if you want to keep history local only)
+# Remove the line below if you want to share sample histories on GitHub
+workspace_history/
