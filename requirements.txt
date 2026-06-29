@@ -1,40 +1,36 @@
-# Core LLM + LangChain ecosystem
+# Core LLM + LangChain Ecosystem
 langchain>=0.2.0
 langchain-core>=0.2.0
 langchain-community>=0.2.0
+langgraph>=0.2.0
 
-# Google Gemini (Replaces OpenAI)
+# Google Gemini Core Bridge
 langchain-google-genai>=4.0.0
 
-# Tavily Search Tool
+# Tavily Search & DuckDuckGo Metasearch Tools
 tavily-python>=0.3.0
+ddgs>=9.0.0
 
-# Web scraping
+# Web Scraping & DOM Parsing Core
 beautifulsoup4>=4.12.0
 requests>=2.31.0
 lxml>=5.0.0
+html5lib>=1.1
 
-# Environment variables
+# Environment Variable & Security Management
 python-dotenv>=1.0.0
 
-# Async support (important for agents/tools)
+# Async Engine Support (High-throughput Agent Synchronization)
 aiohttp>=3.9.0
 
-# Data handling (optional but useful in pipelines)
+# Data Caching & Serialization Caching
 pandas>=2.0.0
-
-# Logging / debugging (optional but recommended)
-rich>=13.7.0
-
-# Retry + robustness
-tenacity>=8.2.0
-
-# JSON handling improvements
 orjson>=3.9.0
-
-# Typing support (helps in bigger projects)
 pydantic>=2.5.0
 
-# Optional (for advanced parsing / HTML cleanup)
-html5lib>=1.1
+# Interface & Observability Layer
 streamlit>=1.30.0
+rich>=13.7.0
+
+# Network Resilience & Exponential Backoff Retries
+tenacity>=8.2.0
